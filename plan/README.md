@@ -1,5 +1,7 @@
 # Python for Data Engineering — 12-Week Plan
 
+> ⚠️ **Since 2026-11-17 this plan is reference only.** The main track is the company project: **[company-project.md](company-project.md)**. Use these day cards when a project step needs a Python topic explained in more depth.
+
 > **Goal:** be confident integrating **any new data source**, writing **clean ETL transformations**, and doing it at scale with **PySpark**, all in production-quality Python.
 
 ⏱ 30–60 min a day · 5 days a week · weekends optional (catch up or rest)
@@ -9,7 +11,7 @@
 
 ## ▶ Where am I?
 
-**Next up: [Day 10 · Big-O and choosing data structures](week-01-pythonic-data.md#day-10)**
+**Paused after Day 10.** Next up is in **[company-project.md](company-project.md#-where-am-i)**.
 
 *(Update this line when you finish a day, so opening this file always tells you what to do next.)*
 

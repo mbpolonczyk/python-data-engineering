@@ -23,7 +23,7 @@ ids.append(3)        # [1, 3]
 ids.extend([4, 5])   # [1, 3, 4, 5]
 ids += [6]           # same as .extend → [1, 3, 4, 5, 6]
 ```
-**Gotcha:** `ids += 7` raises `TypeError: 'int' object is not iterable`, because `+=` on a list means *extend*. `ids.append([4, 5])` adds **one** nested list: `[1, [4, 5]]`. And `ids = ids.append(3)` sets `ids` to `None`.
+**Gotcha:** `ids += 7` raises `TypeError: 'int' object is not iterable`, because `+=` on a list means *extend*. `ids.append([4, 5])` adds **one** nested list: `[1, [4, 5]]`. And `ids = ids.append(3)` sets `ids` to `None`. A string is iterable too: `skus.extend("E5")` adds `'E'` and `'5'`, not `'E5'`. Use `skus.append("E5")` or `skus.extend(["E5"])` (quizzed 2026-11-13).
 **SQL/Spark twin:** `collect_list` builds lists per group. `F.flatten` / `explode` are related to extend.
 **Interview line:** "`append` adds one element, `extend` concatenates an iterable. Both mutate in place and return None."
 **Related:** [`sorted()` vs `list.sort()`](#sorted-vs-listsort), [defaultdict](collections.md#defaultdict)

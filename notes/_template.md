@@ -1,22 +1,13 @@
-# YYYY-MM-DD · Day N
+# YYYY-MM-DD · Session N.N
 
-## Python / PySpark
 - **Topic:**
 - **What I learned (in my own words):**
 - **What tripped me up:**
 - **Question for my teacher:**
 
-## Cloud + English
-- **Topic:**
-- **My writing / speaking task:**
+## Say it out loud
+My interview answer, 3-4 sentences (I give feedback on the English):
 
-  _(write it here, or link the recording)_
+_(write it here)_
 
-- **5 new phrases:**
-  1.
-  2.
-  3.
-  4.
-  5.
-
-## Confidence today (1–5):
+## Confidence today (1-5):

@@ -5,23 +5,23 @@ Spaced repetition for interview questions. Written by the `study-companion` skil
 
 | Term | Topic | Status | Last score | Streak | Interval | Next review |
 |---|---|---|---|---|---|---|
-| pure function (create state inside) | [functions](glossary/functions.md#pure-function-create-state-inside) | 🆕 new | – | 0 | 1 | 2026-11-10 |
-| .append() vs .extend() | [lists](glossary/lists.md#append-vs-extend) | 🆕 new | – | 0 | 1 | 2026-11-10 |
-| string cleaning (lower/replace/split) | [strings](glossary/strings.md#string-cleaning-lower-replace-split) | 🆕 new | – | 0 | 1 | 2026-11-10 |
 | str.translate + string.punctuation | [strings](glossary/strings.md#strtranslate-and-stringpunctuation) | 🆕 new | – | 0 | 1 | 2026-11-10 |
 | re.findall and \w+ | [regex](glossary/regex.md#refindall-and-w) | 🆕 new | – | 0 | 1 | 2026-11-10 |
 | helper function (extract a step) | [functions](glossary/functions.md#helper-function-extract-a-step) | 🆕 new | – | 0 | 1 | 2026-11-10 |
-| Hashing and hashable types | [complexity](glossary/complexity.md#hashing-and-hashable-types) | 🔁 learning | miss | 0 | 1 | 2026-11-11 |
 | timeit.timeit | [complexity](glossary/complexity.md#timeittimeit) | 🆕 new | – | 0 | 1 | 2026-11-11 |
 | lambda | [functions](glossary/functions.md#lambda) | 🆕 new | – | 0 | 1 | 2026-11-11 |
-| dict.get() and KeyError | [dicts](glossary/dicts.md#dictget-and-keyerror) | 🔁 learning | partial | 0 | 3 | 2026-11-12 |
 | defaultdict | [collections](glossary/collections.md#defaultdict) | 🔁 learning | partial | 0 | 3 | 2026-11-12 |
 | generator expression | [generators](glossary/generators.md#generator-expression) | 🔁 learning | partial | 0 | 3 | 2026-11-13 |
 | Counter | [collections](glossary/collections.md#counter) | 🔁 learning | partial | 0 | 3 | 2026-11-13 |
 | the seen set pattern | [complexity](glossary/complexity.md#the-seen-set-pattern) | 🔁 learning | partial | 0 | 3 | 2026-11-13 |
+| Hashing and hashable types | [complexity](glossary/complexity.md#hashing-and-hashable-types) | 🔁 learning | partial | 0 | 1 | 2026-11-14 |
+| .append() vs .extend() | [lists](glossary/lists.md#append-vs-extend) | 🔁 learning | partial | 0 | 3 | 2026-11-16 |
+| pure function (create state inside) | [functions](glossary/functions.md#pure-function-create-state-inside) | 🔁 learning | partial | 0 | 3 | 2026-11-16 |
 | sorted() vs list.sort() | [lists](glossary/lists.md#sorted-vs-listsort) | 🔁 learning | strong | 1 | 7 | 2026-11-17 |
 | list vs set vs dict | [complexity](glossary/complexity.md#list-vs-set-vs-dict) | 🔁 learning | strong | 1 | 7 | 2026-11-17 |
 | Big-O notation | [complexity](glossary/complexity.md#big-o-notation) | 🔁 learning | strong | 1 | 7 | 2026-11-17 |
+| string cleaning (lower/replace/split) | [strings](glossary/strings.md#string-cleaning-lower-replace-split) | 🔁 learning | partial | 0 | 1 | 2026-11-19 |
+| dict.get() and KeyError | [dicts](glossary/dicts.md#dictget-and-keyerror) | 🔁 learning | strong | 1 | 7 | 2026-11-25 |
 
 ## History
 
@@ -40,3 +40,8 @@ Spaced repetition for interview questions. Written by the `study-companion` skil
 - 2026-11-10 · Hashing and hashable types · define · partial · "jumps straight to value; word 'hashing' missing"
 - 2026-11-10 · Hashing and hashable types · scenario · miss · "said duplicates, suggested set; it's mutability, use tuple"
 - 2026-11-10 · the seen set pattern · scenario · partial · "dict.fromkeys right; O(n) memory trade-off missing"
+- 2026-11-13 · .append() vs .extend() · predict-output · partial · "append right; extend('E5') iterates the string → 'E', '5', len 5"
+- 2026-11-13 · pure function (create state inside) · scenario · partial · "cause right (shared global state); fix not given: move totals = defaultdict(float) inside"
+- 2026-11-13 · Hashing and hashable types · predict-output · partial · "a, b, d right after a hint; c unsure: a tuple holding a list is unhashable"
+- 2026-11-18 · string cleaning (lower/replace/split) · predict-output · partial · "missed double space → __; join-key risk not named"
+- 2026-11-18 · dict.get() and KeyError · scenario · strong · "KeyError named; .get with default unassigned"
