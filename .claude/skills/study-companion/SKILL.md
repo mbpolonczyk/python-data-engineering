@@ -1,17 +1,17 @@
 ---
 name: study-companion
-description: Glossary notes and interview-style questioning for the Python/PySpark data-engineering study plan in this repo. Use when the user says "check day N", "save notes", "add X to my notes", "interview me", "interview me on <topic>", "quiz me", or when the daily lesson's quiz step needs questions (pick due items from notes/review-log.md). Writes term cards to notes/glossary/ and scores answers with spaced repetition in notes/review-log.md.
+description: Glossary notes and interview-style questioning for the Python/PySpark data-engineering study plan in this repo. Use when the user says "done N.N" (e.g. "done 1.3"), "save notes", "add X to my notes", "interview me", "interview me on <topic>", "quiz me", or when a session's warm-up needs questions (pick due items from notes/review-log.md). Writes term cards to notes/glossary/ and scores answers with spaced repetition in notes/review-log.md.
 ---
 
 # Study companion
 
-Three modes. Pick the one that matches the request; "check day N" runs **Save notes** after the code review from `CLAUDE.md`.
+Three modes. Pick the one that matches the request; "done N.N" runs **Save notes** after the code review from `CLAUDE.md`.
 
 Files this skill owns (all committed to git, all English):
 
 | File | Purpose |
 |---|---|
-| `notes/glossary/README.md` | Index: term → topic file → day learned |
+| `notes/glossary/README.md` | Index: term → topic file → session learned (older cards say "Day N") |
 | `notes/glossary/<topic>.md` | Term cards, grouped by topic (kebab-case file names, e.g. `collections.md`, `generators.md`, `pyspark-dataframe.md`) |
 | `notes/review-log.md` | One row per term with score and next review date, plus a history of every question asked |
 
@@ -21,10 +21,10 @@ Today's date comes from the environment. Never put company code, credentials or 
 
 ## Mode 1 · Save notes
 
-Trigger: "check day N", "save notes", "add X to my notes".
+Trigger: "done N.N", "save notes", "add X to my notes".
 
-1. **Collect terms.** Read the day's card in `plan/`, the user's code in `src/dayN/`, and what was taught in this conversation. A term is any function, method, class, keyword, concept or gotcha the user met *for the first time* or clearly struggled with (e.g. `Counter.most_common`, `defaultdict`, generator expression, `KeyError`, in-place vs copy). Skip trivia the user clearly already knows (`print`, `len`).
-2. **Check the index** (`notes/glossary/README.md`). If a card exists, **extend** it (add an example, gotcha or "Seen again: Day N") — never duplicate it.
+1. **Collect terms.** Read the session's step in `plan/python-first.md`, the user's code in `src/sB_S/` (e.g. `src/s1_3/`), and what was taught in this conversation. A term is any function, method, class, keyword, concept or gotcha the user met *for the first time* or clearly struggled with (e.g. `Counter.most_common`, `defaultdict`, generator expression, `KeyError`, in-place vs copy). Skip trivia the user clearly already knows (`print`, `len`).
+2. **Check the index** (`notes/glossary/README.md`). If a card exists, **extend** it (add an example, gotcha or "Seen again: Session N.N") — never duplicate it.
 3. **Write each new card** in the format from [references/card-template.md](references/card-template.md), into the right topic file. Create the topic file if needed, with a `# <Topic>` heading and a one-line description. Keep cards in the order they were learned.
 4. **Update the index**: one row per term, sorted A–Z, linking to the card anchor.
 5. **Add every new term to `notes/review-log.md`** with status `new`, interval `1` and next review = tomorrow. Terms the user missed in today's quiz get next review = tomorrow too.
@@ -52,9 +52,9 @@ Trigger: "interview me", "interview me on <topic/term>", "quiz me".
 
 ## Mode 3 · Spaced review (feeds the daily lesson quiz)
 
-When `CLAUDE.md`'s daily lesson reaches the quiz step:
+When a session reaches its warm-up (step 2 in `CLAUDE.md`):
 
-- Read `notes/review-log.md`. Of the 3 quiz questions, take **up to 2 from due terms** (oldest due first); the rest cover yesterday's material.
+- Read `notes/review-log.md`. Of the 2 warm-up questions, take **due terms** (oldest due first). If none are due, use last session's material. Never ask more than 2 overdue items per session, and never "catch up".
 - Ask, score and log them exactly as in Mode 2.
 
 ### Scheduling rules (simple SM-2)
@@ -65,7 +65,7 @@ When `CLAUDE.md`'s daily lesson reaches the quiz step:
 | `partial` | 3 days (or keep the current interval if it's already shorter) | unchanged |
 | `strong` | max(7, current interval × 2), capped at 60 | +1 |
 
-Next review = today + new interval. A term with streak ≥ 3 and an interval ≥ 30 is **solid**: mark it ✅ in the Status column and only ask it about once a month.
+Next review = today + new interval. Reviews only happen in sessions (about 2 a week), so "due" means "due by the session date". A term with streak ≥ 3 and an interval ≥ 30 is **solid**: mark it ✅ in the Status column and only ask it about once a month.
 
 ### `notes/review-log.md` format
 
