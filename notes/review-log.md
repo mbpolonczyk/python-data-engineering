@@ -5,8 +5,6 @@ Spaced repetition for interview questions. Written by the `study-companion` skil
 
 | Term | Topic | Status | Last score | Streak | Interval | Next review |
 |---|---|---|---|---|---|---|
-| str.translate + string.punctuation | [strings](glossary/strings.md#strtranslate-and-stringpunctuation) | 🆕 new | – | 0 | 1 | 2026-11-10 |
-| re.findall and \w+ | [regex](glossary/regex.md#refindall-and-w) | 🆕 new | – | 0 | 1 | 2026-11-10 |
 | helper function (extract a step) | [functions](glossary/functions.md#helper-function-extract-a-step) | 🆕 new | – | 0 | 1 | 2026-11-10 |
 | timeit.timeit | [complexity](glossary/complexity.md#timeittimeit) | 🆕 new | – | 0 | 1 | 2026-11-11 |
 | lambda | [functions](glossary/functions.md#lambda) | 🆕 new | – | 0 | 1 | 2026-11-11 |
@@ -22,6 +20,13 @@ Spaced repetition for interview questions. Written by the `study-companion` skil
 | Big-O notation | [complexity](glossary/complexity.md#big-o-notation) | 🔁 learning | strong | 1 | 7 | 2026-11-17 |
 | string cleaning (lower/replace/split) | [strings](glossary/strings.md#string-cleaning-lower-replace-split) | 🔁 learning | partial | 0 | 1 | 2026-11-19 |
 | dict.get() and KeyError | [dicts](glossary/dicts.md#dictget-and-keyerror) | 🔁 learning | strong | 1 | 7 | 2026-11-25 |
+| `requests.get()` | [requests-api](glossary/requests-api.md#requestsget) | 🆕 new | – | 0 | 1 | 2026-12-08 |
+| type() | [requests-api](glossary/requests-api.md#type) | 🆕 new | – | 0 | 1 | 2026-12-08 |
+| str.translate + string.punctuation | [strings](glossary/strings.md#strtranslate-and-stringpunctuation) | 🔁 learning | partial | 0 | 1 | 2026-12-09 |
+| re.findall and \w+ | [regex](glossary/regex.md#refindall-and-w) | 🔁 learning | partial | 0 | 1 | 2026-12-09 |
+| Response object | [requests-api](glossary/requests-api.md#response-object) | 🔁 learning | partial | 0 | 3 | 2026-12-10 |
+| Indexing a string vs a dict | [requests-api](glossary/requests-api.md#indexing-a-string-vs-a-dict) | 🔁 learning | partial | 0 | 3 | 2026-12-10 |
+| HTTP status codes | [requests-api](glossary/requests-api.md#http-status-codes) | 🔁 learning | strong | 1 | 7 | 2026-12-14 |
 
 ## History
 
@@ -45,3 +50,8 @@ Spaced repetition for interview questions. Written by the `study-companion` skil
 - 2026-11-13 · Hashing and hashable types · predict-output · partial · "a, b, d right after a hint; c unsure: a tuple holding a list is unhashable"
 - 2026-11-18 · string cleaning (lower/replace/split) · predict-output · partial · "missed double space → __; join-key risk not named"
 - 2026-11-18 · dict.get() and KeyError · scenario · strong · "KeyError named; .get with default unassigned"
+- 2026-12-07 · HTTP status codes · predict-output · strong · "404, product id not found"
+- 2026-12-07 · Response object · define · partial · "listed parts right; purpose of each missing"
+- 2026-12-07 · Indexing a string vs a dict · spot-the-bug · partial · "string vs dict right; missing: strings take integer positions"
+- 2026-12-08 · str.translate + string.punctuation · predict-output · partial · "output right after a hint; matching reason missing"
+- 2026-12-08 · re.findall and \w+ · predict-output · partial · "list without punctuation right; USB-C split missing"

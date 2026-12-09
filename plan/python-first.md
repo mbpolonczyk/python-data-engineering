@@ -9,7 +9,7 @@
 
 ## ▶ Where am I?
 
-**Next up: Block 1 · Session 1.1 · Make my first request**
+**Next up: Block 1 · Session 1.2 · Formats: txt, CSV, JSON** *(1.1 done 2026-12-07)*
 
 *(Update this line after every session.)*
 
