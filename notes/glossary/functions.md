@@ -37,11 +37,18 @@ def to_words(text):
     return re.findall(r"[\w']+", text.lower())
 
 to_words("Great drill, great price!")   # ['great', 'drill', 'great', 'price']
+
+def clean_title(title):
+    """Return a product title in lowercase, trimmed, with '-' replaced by a space."""
+    return title.lower().strip().replace("-", " ")
+
+clean_title("  Cordless-Drill  ")        # 'cordless drill'
 ```
-**Gotcha:** Give it one job and a name that says what it returns. Keep it pure, with no prints or global state, so you can unit-test it alone with edge cases (`""`, `"Bad!!"`).
+**Two properties to remember:** (1) **One job**, and the name says what it returns (`clean_title`, not `process`). (2) **Pure:** no prints and no global state, so the same input always gives the same output.
+**Gotcha:** Because it is pure, you can unit-test it alone with edge cases (`""`, `"Bad!!"`, double spaces).
 **Interview line:** "When a line gets long I pull it into a helper, so it's readable, reusable and testable on its own."
 **Related:** [Pure function](#pure-function-create-state-inside), [`re.findall`](regex.md#refindall-and-w)
-_Learned: Day 9 · 2026-11-09_
+_Learned: Day 9 · 2026-11-09 · Seen again: Session 1.2_
 
 ### `lambda`
 **What:** A tiny function with no name, written on one line: `lambda inputs: result`. Used when you need to hand a small piece of code to another function.
@@ -51,7 +58,8 @@ sorted(orders, key=lambda o: o["value"])     # sort by value: id 2 first
 max(orders, key=lambda o: o["value"])        # {'id': 1, 'value': 120}
 ```
 **Gotcha:** One expression only, no statements or `return`. If it needs a name or more than one line, write a normal `def`.
+**Also:** `max(orders, key=lambda o: o["value"])` returns the **whole order dict**, not just the value. `key=` tells `max` what to compare; without it, Python can't compare dicts and raises `TypeError`.
 **SQL/Spark twin:** Spark UDFs are often written as lambdas: `udf(lambda s: s.lower())`.
 **Interview line:** "I use a lambda for one-off keys, like `sorted(..., key=lambda o: o['value'])`; anything reusable gets a real `def`."
 **Related:** [`timeit.timeit`](complexity.md#timeittimeit), [`sorted()` vs `list.sort()`](lists.md#sorted-vs-listsort)
-_Learned: Day 10 · 2026-11-10_
+_Learned: Day 10 · 2026-11-10 · Seen again: Session 1.2_

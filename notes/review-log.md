@@ -5,9 +5,7 @@ Spaced repetition for interview questions. Written by the `study-companion` skil
 
 | Term | Topic | Status | Last score | Streak | Interval | Next review |
 |---|---|---|---|---|---|---|
-| helper function (extract a step) | [functions](glossary/functions.md#helper-function-extract-a-step) | 🆕 new | – | 0 | 1 | 2026-11-10 |
 | timeit.timeit | [complexity](glossary/complexity.md#timeittimeit) | 🆕 new | – | 0 | 1 | 2026-11-11 |
-| lambda | [functions](glossary/functions.md#lambda) | 🆕 new | – | 0 | 1 | 2026-11-11 |
 | defaultdict | [collections](glossary/collections.md#defaultdict) | 🔁 learning | partial | 0 | 3 | 2026-11-12 |
 | generator expression | [generators](glossary/generators.md#generator-expression) | 🔁 learning | partial | 0 | 3 | 2026-11-13 |
 | Counter | [collections](glossary/collections.md#counter) | 🔁 learning | partial | 0 | 3 | 2026-11-13 |
@@ -26,7 +24,14 @@ Spaced repetition for interview questions. Written by the `study-companion` skil
 | re.findall and \w+ | [regex](glossary/regex.md#refindall-and-w) | 🔁 learning | partial | 0 | 1 | 2026-12-09 |
 | Response object | [requests-api](glossary/requests-api.md#response-object) | 🔁 learning | partial | 0 | 3 | 2026-12-10 |
 | Indexing a string vs a dict | [requests-api](glossary/requests-api.md#indexing-a-string-vs-a-dict) | 🔁 learning | partial | 0 | 3 | 2026-12-10 |
+| `json.load` vs `json.loads` | [files-and-json](glossary/files-and-json.md#jsonload-vs-jsonloads) | 🆕 new | – | 0 | 1 | 2026-12-10 |
+| `json.dump` vs `json.dumps` | [files-and-json](glossary/files-and-json.md#jsondump-vs-jsondumps) | 🆕 new | – | 0 | 1 | 2026-12-10 |
+| `open()` and `with` | [files-and-json](glossary/files-and-json.md#open-and-with) | 🆕 new | – | 0 | 1 | 2026-12-10 |
 | HTTP status codes | [requests-api](glossary/requests-api.md#http-status-codes) | 🔁 learning | strong | 1 | 7 | 2026-12-14 |
+| `csv.DictWriter` | [files-and-json](glossary/files-and-json.md#csvdictwriter) | 🆕 new | – | 0 | 1 | 2026-12-15 |
+| `extrasaction="ignore"` | [files-and-json](glossary/files-and-json.md#extrasactionignore) | 🆕 new | – | 0 | 1 | 2026-12-15 |
+| helper function (extract a step) | [functions](glossary/functions.md#helper-function-extract-a-step) | 🔁 learning | partial | 0 | 3 | 2026-12-16 |
+| lambda | [functions](glossary/functions.md#lambda) | 🔁 learning | partial | 0 | 3 | 2026-12-16 |
 
 ## History
 
@@ -55,3 +60,6 @@ Spaced repetition for interview questions. Written by the `study-companion` skil
 - 2026-12-07 · Indexing a string vs a dict · spot-the-bug · partial · "string vs dict right; missing: strings take integer positions"
 - 2026-12-08 · str.translate + string.punctuation · predict-output · partial · "output right after a hint; matching reason missing"
 - 2026-12-08 · re.findall and \w+ · predict-output · partial · "list without punctuation right; USB-C split missing"
+- 2026-12-09 · json.load vs json.loads · compare · partial · "string vs file right (short answer); filename bug not mentioned"
+- 2026-12-13 · helper function (extract a step) · define · partial · "readable/testable/reusable + clear name right; 'one job' and 'pure, no prints/global state' missing; pasted glossary example instead of writing the title-cleaning helper"
+- 2026-12-13 · lambda · predict-output · partial · "result {'id': 3, 'value': 200} right; explanation called it a key-value pair (it is the whole order dict); why max needs key= missing"

@@ -7,7 +7,8 @@
 
 # Predict first: what would response.text["title"] do, and why? You met this in 1.1.
 
-import requests, json
+import requests
+import json
 
 response = requests.get("https://dummyjson.com/products/1")
 product = json.loads(response.text)
@@ -36,4 +37,5 @@ print(loaded["title"])
 # json.loads parses a JSON string, for example response.text. json.load reads from an open file object. 
 # The s stands for string. A common bug is passing a filename to json.load, which fails because it expects the opened file,
 # not the path. For writing it's the same pattern: dumps returns a string and dump writes to a file.
+
 
